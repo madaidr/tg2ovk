@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tg2ovk", "tg2ovk.csproj", "{D9547FE5-367D-41CE-9D32-DC3234430FAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D9547FE5-367D-41CE-9D32-DC3234430FAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9547FE5-367D-41CE-9D32-DC3234430FAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9547FE5-367D-41CE-9D32-DC3234430FAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9547FE5-367D-41CE-9D32-DC3234430FAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {628110EB-B6B7-4C12-AA48-2B4532DE2527}
+	EndGlobalSection
+EndGlobal
